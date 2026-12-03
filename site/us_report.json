@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "object": "MarketDigest",
-  "trade_date": "2026-12-02",
+  "trade_date": "2026-12-03",
   "market": "us",
   "markets": [
     "us"
   ],
   "detail_url": "",
-  "generated_at": "2026-12-02T17:42:04.262229+00:00",
+  "generated_at": "2026-12-03T21:41:29.285176+00:00",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
     "blue_chip_income": "蓝筹收益质量",
@@ -27,117 +27,117 @@
       "market": "us",
       "market_name": "美股",
       "benchmark": "S&P 500 (SPY)",
-      "trade_date": "2026-12-02",
+      "trade_date": "2026-12-03",
       "strategy_count": 2,
       "strategies": [
         {
-          "run_id": "41cafe481267",
+          "run_id": "de8c3bca252e",
           "strategy": "global_value",
           "display_name": "全球低估值",
           "market": "us",
           "track": "rules",
           "llm_ranked": false,
           "llm_market_view": "",
-          "created_at": "2026-12-02T17:41:57.682953+00:00",
+          "created_at": "2026-12-03T21:41:18.965580+00:00",
           "pick_count": 5,
           "degradation": [],
           "picks": [
             {
               "rank": 1,
+              "code": "FIS",
+              "name": "Fidelity National Information Services, Inc.",
+              "industry": "Technology",
+              "price": 26.13,
+              "pe_ratio": 3.9,
+              "pb_ratio": 0.83,
+              "market_cap_yi": 134.7,
+              "final_score": 81.47,
+              "screen_score": 77.87,
+              "change_pct": -2.9,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "超跌反转+流动性因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 2,
+              "code": "PBR-A",
+              "name": "Petróleo Brasileiro S.A. - Petrobras",
+              "industry": "Energy",
+              "price": 14.6,
+              "pe_ratio": 3.5,
+              "pb_ratio": 0.94,
+              "market_cap_yi": 999.6,
+              "final_score": 79.16,
+              "screen_score": 75.56,
+              "change_pct": -2.21,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "市值规模+超跌反转因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 3,
               "code": "BBD",
               "name": "Banco Bradesco S.A.",
               "industry": "Financial Services",
-              "price": 2.67,
-              "pe_ratio": 6.2,
-              "pb_ratio": 0.73,
-              "market_cap_yi": 298.7,
-              "final_score": 80.12,
-              "screen_score": 76.52,
-              "change_pct": -2.37,
+              "price": 2.55,
+              "pe_ratio": 5.7,
+              "pb_ratio": 0.69,
+              "market_cap_yi": 284.7,
+              "final_score": 78.92,
+              "screen_score": 75.32,
+              "change_pct": -3.28,
               "risk_level": "low",
               "risk_flags": [],
               "ranking_reason": "超跌反转+市值规模因子靠前",
               "announcement_risk_flags": []
             },
             {
-              "rank": 2,
-              "code": "CTVA",
-              "name": "Corteva, Inc.",
-              "industry": "Basic Materials",
-              "price": 8.11,
-              "pe_ratio": 6.2,
-              "pb_ratio": 0.53,
-              "market_cap_yi": 54.1,
-              "final_score": 79.22,
-              "screen_score": 75.62,
-              "change_pct": -1.88,
-              "risk_level": "low",
-              "risk_flags": [],
-              "ranking_reason": "超跌反转+估值因子靠前",
-              "announcement_risk_flags": []
-            },
-            {
-              "rank": 3,
-              "code": "PBR-A",
+              "rank": 4,
+              "code": "PBR",
               "name": "Petróleo Brasileiro S.A. - Petrobras",
               "industry": "Energy",
-              "price": 14.96,
-              "pe_ratio": 3.6,
-              "pb_ratio": 0.96,
-              "market_cap_yi": 1024.2,
-              "final_score": 78.67,
-              "screen_score": 76.27,
-              "change_pct": 0.13,
+              "price": 16.48,
+              "pe_ratio": 3.9,
+              "pb_ratio": 1.06,
+              "market_cap_yi": 1062.0,
+              "final_score": 76.93,
+              "screen_score": 75.73,
+              "change_pct": -1.9,
               "risk_level": "low",
               "risk_flags": [],
               "ranking_reason": "市值规模+流动性因子靠前",
-              "announcement_risk_flags": []
-            },
-            {
-              "rank": 4,
-              "code": "FIS",
-              "name": "Fidelity National Information Services, Inc.",
-              "industry": "Technology",
-              "price": 26.82,
-              "pe_ratio": 4.0,
-              "pb_ratio": 0.85,
-              "market_cap_yi": 138.2,
-              "final_score": 77.84,
-              "screen_score": 75.44,
-              "change_pct": 0.41,
-              "risk_level": "low",
-              "risk_flags": [],
-              "ranking_reason": "估值+流动性因子靠前",
               "announcement_risk_flags": []
             },
             {
               "rank": 5,
-              "code": "PBR",
-              "name": "Petróleo Brasileiro S.A. - Petrobras",
-              "industry": "Energy",
-              "price": 16.9,
-              "pe_ratio": 4.0,
-              "pb_ratio": 1.08,
-              "market_cap_yi": 1089.1,
-              "final_score": 75.63,
-              "screen_score": 75.63,
-              "change_pct": 0.18,
+              "code": "CMCSA",
+              "name": "Comcast Corporation",
+              "industry": "Communication Services",
+              "price": 24.91,
+              "pe_ratio": 7.9,
+              "pb_ratio": 0.96,
+              "market_cap_yi": 884.6,
+              "final_score": 76.38,
+              "screen_score": 75.18,
+              "change_pct": -1.5,
               "risk_level": "low",
               "risk_flags": [],
-              "ranking_reason": "市值规模+流动性因子靠前",
+              "ranking_reason": "流动性+市值规模因子靠前",
               "announcement_risk_flags": []
             }
           ]
         },
         {
-          "run_id": "1a18d3cb510a",
+          "run_id": "0094c4669cde",
           "strategy": "us_momentum_quality",
           "display_name": "US Momentum Quality",
           "market": "us",
           "track": "rules",
           "llm_ranked": false,
           "llm_market_view": "",
-          "created_at": "2026-12-02T17:41:57.802680+00:00",
+          "created_at": "2026-12-03T21:41:19.076806+00:00",
           "pick_count": 5,
           "degradation": [],
           "picks": [
@@ -146,84 +146,84 @@
               "code": "PCG",
               "name": "PG&E Corporation",
               "industry": "Utilities",
-              "price": 14.71,
-              "pe_ratio": 10.9,
+              "price": 14.64,
+              "pe_ratio": 10.8,
               "pb_ratio": 0.98,
-              "market_cap_yi": 324.1,
-              "final_score": 78.58,
-              "screen_score": 76.18,
-              "change_pct": 1.98,
+              "market_cap_yi": 322.4,
+              "final_score": 78.29,
+              "screen_score": 75.89,
+              "change_pct": 0.0,
               "risk_level": "low",
               "risk_flags": [],
-              "ranking_reason": "流动性+估值因子靠前",
+              "ranking_reason": "流动性+活跃度因子靠前",
               "announcement_risk_flags": []
             },
             {
               "rank": 2,
-              "code": "MTZ",
-              "name": "MasTec, Inc.",
-              "industry": "Industrials",
-              "price": 190.93,
-              "pe_ratio": 31.1,
-              "pb_ratio": 3.67,
-              "market_cap_yi": 153.3,
-              "final_score": 76.73,
-              "screen_score": 74.93,
-              "change_pct": 4.95,
+              "code": "ACN",
+              "name": "Accenture plc",
+              "industry": "Technology",
+              "price": 249.7,
+              "pe_ratio": 18.4,
+              "pb_ratio": 4.71,
+              "market_cap_yi": 1475.1,
+              "final_score": 77.28,
+              "screen_score": 75.48,
+              "change_pct": 6.06,
               "risk_level": "low",
               "risk_flags": [],
-              "ranking_reason": "流动性+活跃度因子靠前",
+              "ranking_reason": "流动性+市值规模因子靠前",
               "announcement_risk_flags": []
             },
             {
               "rank": 3,
-              "code": "RKT",
-              "name": "Rocket Companies, Inc.",
-              "industry": "Financial Services",
-              "price": 15.66,
-              "pe_ratio": null,
-              "pb_ratio": 1.83,
-              "market_cap_yi": 444.6,
-              "final_score": 76.68,
-              "screen_score": 76.68,
-              "change_pct": 3.95,
+              "code": "WMB",
+              "name": "The Williams Companies, Inc.",
+              "industry": "Energy",
+              "price": 73.83,
+              "pe_ratio": 27.2,
+              "pb_ratio": 5.88,
+              "market_cap_yi": 923.0,
+              "final_score": 74.46,
+              "screen_score": 74.46,
+              "change_pct": 2.13,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "流动性+市值规模因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 4,
+              "code": "MLM",
+              "name": "Martin Marietta Materials, Inc.",
+              "industry": "Basic Materials",
+              "price": 561.14,
+              "pe_ratio": 41.9,
+              "pb_ratio": 2.26,
+              "market_cap_yi": 399.1,
+              "final_score": 73.94,
+              "screen_score": 73.94,
+              "change_pct": 3.61,
               "risk_level": "low",
               "risk_flags": [],
               "ranking_reason": "流动性+活跃度因子靠前",
               "announcement_risk_flags": []
             },
             {
-              "rank": 4,
-              "code": "REGN",
-              "name": "Regeneron Pharmaceuticals, Inc.",
-              "industry": "Healthcare",
-              "price": 1006.34,
-              "pe_ratio": 22.2,
-              "pb_ratio": 3.01,
-              "market_cap_yi": 1041.0,
-              "final_score": 75.14,
-              "screen_score": 75.14,
-              "change_pct": 2.92,
-              "risk_level": "low",
-              "risk_flags": [],
-              "ranking_reason": "流动性+市值规模因子靠前",
-              "announcement_risk_flags": []
-            },
-            {
               "rank": 5,
-              "code": "SU",
-              "name": "Suncor Energy Inc.",
-              "industry": "Energy",
-              "price": 67.95,
-              "pe_ratio": 9.9,
-              "pb_ratio": 2.23,
-              "market_cap_yi": 782.3,
-              "final_score": 73.35,
-              "screen_score": 73.35,
-              "change_pct": 1.66,
+              "code": "DG",
+              "name": "Dollar General Corporation",
+              "industry": "Consumer Defensive",
+              "price": 134.02,
+              "pe_ratio": 17.4,
+              "pb_ratio": 3.18,
+              "market_cap_yi": 295.7,
+              "final_score": 73.38,
+              "screen_score": 73.38,
+              "change_pct": 0.53,
               "risk_level": "low",
               "risk_flags": [],
-              "ranking_reason": "流动性+市值规模因子靠前",
+              "ranking_reason": "流动性+活跃度因子靠前",
               "announcement_risk_flags": []
             }
           ]
@@ -231,9 +231,9 @@
       ],
       "top_picks": [
         {
-          "code": "BBD",
-          "name": "Banco Bradesco S.A.",
-          "industry": "Financial Services",
+          "code": "FIS",
+          "name": "Fidelity National Information Services, Inc.",
+          "industry": "Technology",
           "strategy_count": 1,
           "strategies": [
             "global_value"
@@ -241,30 +241,12 @@
           "strategy_display_names": [
             "全球低估值"
           ],
-          "avg_final_score": 80.12,
-          "price": 2.67,
-          "pe_ratio": 6.2,
-          "pb_ratio": 0.73,
-          "change_pct": -2.37,
-          "ranking_reason": "超跌反转+市值规模因子靠前"
-        },
-        {
-          "code": "CTVA",
-          "name": "Corteva, Inc.",
-          "industry": "Basic Materials",
-          "strategy_count": 1,
-          "strategies": [
-            "global_value"
-          ],
-          "strategy_display_names": [
-            "全球低估值"
-          ],
-          "avg_final_score": 79.22,
-          "price": 8.11,
-          "pe_ratio": 6.2,
-          "pb_ratio": 0.53,
-          "change_pct": -1.88,
-          "ranking_reason": "超跌反转+估值因子靠前"
+          "avg_final_score": 81.47,
+          "price": 26.13,
+          "pe_ratio": 3.9,
+          "pb_ratio": 0.83,
+          "change_pct": -2.9,
+          "ranking_reason": "超跌反转+流动性因子靠前"
         },
         {
           "code": "PBR-A",
@@ -277,12 +259,30 @@
           "strategy_display_names": [
             "全球低估值"
           ],
-          "avg_final_score": 78.67,
-          "price": 14.96,
-          "pe_ratio": 3.6,
-          "pb_ratio": 0.96,
-          "change_pct": 0.13,
-          "ranking_reason": "市值规模+流动性因子靠前"
+          "avg_final_score": 79.16,
+          "price": 14.6,
+          "pe_ratio": 3.5,
+          "pb_ratio": 0.94,
+          "change_pct": -2.21,
+          "ranking_reason": "市值规模+超跌反转因子靠前"
+        },
+        {
+          "code": "BBD",
+          "name": "Banco Bradesco S.A.",
+          "industry": "Financial Services",
+          "strategy_count": 1,
+          "strategies": [
+            "global_value"
+          ],
+          "strategy_display_names": [
+            "全球低估值"
+          ],
+          "avg_final_score": 78.92,
+          "price": 2.55,
+          "pe_ratio": 5.7,
+          "pb_ratio": 0.69,
+          "change_pct": -3.28,
+          "ranking_reason": "超跌反转+市值规模因子靠前"
         },
         {
           "code": "PCG",
@@ -295,35 +295,17 @@
           "strategy_display_names": [
             "US Momentum Quality"
           ],
-          "avg_final_score": 78.58,
-          "price": 14.71,
-          "pe_ratio": 10.9,
+          "avg_final_score": 78.29,
+          "price": 14.64,
+          "pe_ratio": 10.8,
           "pb_ratio": 0.98,
-          "change_pct": 1.98,
-          "ranking_reason": "流动性+估值因子靠前"
+          "change_pct": 0.0,
+          "ranking_reason": "流动性+活跃度因子靠前"
         },
         {
-          "code": "FIS",
-          "name": "Fidelity National Information Services, Inc.",
+          "code": "ACN",
+          "name": "Accenture plc",
           "industry": "Technology",
-          "strategy_count": 1,
-          "strategies": [
-            "global_value"
-          ],
-          "strategy_display_names": [
-            "全球低估值"
-          ],
-          "avg_final_score": 77.84,
-          "price": 26.82,
-          "pe_ratio": 4.0,
-          "pb_ratio": 0.85,
-          "change_pct": 0.41,
-          "ranking_reason": "估值+流动性因子靠前"
-        },
-        {
-          "code": "MTZ",
-          "name": "MasTec, Inc.",
-          "industry": "Industrials",
           "strategy_count": 1,
           "strategies": [
             "us_momentum_quality"
@@ -331,12 +313,30 @@
           "strategy_display_names": [
             "US Momentum Quality"
           ],
-          "avg_final_score": 76.73,
-          "price": 190.93,
-          "pe_ratio": 31.1,
-          "pb_ratio": 3.67,
-          "change_pct": 4.95,
-          "ranking_reason": "流动性+活跃度因子靠前"
+          "avg_final_score": 77.28,
+          "price": 249.7,
+          "pe_ratio": 18.4,
+          "pb_ratio": 4.71,
+          "change_pct": 6.06,
+          "ranking_reason": "流动性+市值规模因子靠前"
+        },
+        {
+          "code": "PBR",
+          "name": "Petróleo Brasileiro S.A. - Petrobras",
+          "industry": "Energy",
+          "strategy_count": 1,
+          "strategies": [
+            "global_value"
+          ],
+          "strategy_display_names": [
+            "全球低估值"
+          ],
+          "avg_final_score": 76.93,
+          "price": 16.48,
+          "pe_ratio": 3.9,
+          "pb_ratio": 1.06,
+          "change_pct": -1.9,
+          "ranking_reason": "市值规模+流动性因子靠前"
         }
       ]
     }
@@ -347,6 +347,6 @@
     "errors": []
   },
   "degradation": [],
-  "im_card_markdown": "**AlphaSift 全球市场盘后精选 (2026-12-02)｜美股**\n- **美股**（2 组策略 · 2026-12-02）：BBD Banco Br(80.1分)、CTVA Corteva,(79.2分)、PBR-A Petróleo(78.7分)\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 151
+  "im_card_markdown": "**AlphaSift 全球市场盘后精选 (2026-12-03)｜美股**\n- **美股**（2 组策略 · 2026-12-03）：FIS Fidelity(81.5分)、PBR-A Petróleo(79.2分)、BBD Banco Br(78.9分)\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 150
 }
