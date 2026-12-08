@@ -1,0 +1,32 @@
+{
+  "session": "us",
+  "date": "2026-12-07",
+  "finished_at": "2026-12-08T07:48:55+00:00",
+  "entries": [
+    {
+      "market": "us",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "d8c75ee72c59",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.1
+    },
+    {
+      "market": "us",
+      "strategy": "us_momentum_quality",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "a7d62bd5e010",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.2
+    }
+  ],
+  "effective_dates": {
+    "us": "2026-12-07"
+  }
+}
