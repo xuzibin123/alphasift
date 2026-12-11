@@ -1,0 +1,149 @@
+{
+  "session": "asia",
+  "date": "2026-12-11",
+  "finished_at": "2026-12-11T03:49:14+00:00",
+  "entries": [
+    {
+      "market": "cn",
+      "strategy": "balanced_alpha",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "blue_chip_income",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "capital_heat",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "dual_low",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "low_volatility_quality",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "momentum_quality",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "oversold_reversal",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "quality_value",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "shrink_pullback",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "volume_breakout",
+      "track": "rules",
+      "status": "failed",
+      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
+      "seconds": 0.0
+    },
+    {
+      "market": "hk",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "13173e2e31a6",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "jp",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "ad13ebd9ae20",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "kr",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "a7cb0dc313a6",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "tw",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "5b8b374943de",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.1
+    },
+    {
+      "market": "in",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "9d1f23c0793c",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    }
+  ],
+  "effective_dates": {
+    "hk": "2026-12-11",
+    "jp": "2026-12-11",
+    "kr": "2026-12-11",
+    "tw": "2026-12-11",
+    "in": "2026-12-11"
+  }
+}
