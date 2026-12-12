@@ -1,149 +1,247 @@
 {
   "session": "asia",
   "date": "2026-12-11",
-  "finished_at": "2026-12-11T03:49:14+00:00",
+  "finished_at": "2026-12-12T03:36:15+00:00",
   "entries": [
     {
       "market": "cn",
       "strategy": "balanced_alpha",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "e05f33d23168",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
     },
     {
       "market": "cn",
       "strategy": "blue_chip_income",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "0055b73f5b17",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
     },
     {
       "market": "cn",
       "strategy": "capital_heat",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "dddb0ab595be",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
     },
     {
       "market": "cn",
       "strategy": "dual_low",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "50117a66ffff",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
     },
     {
       "market": "cn",
       "strategy": "low_volatility_quality",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "e776062d316a",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.2
     },
     {
       "market": "cn",
       "strategy": "momentum_quality",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "17c4103d78ec",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
     },
     {
       "market": "cn",
       "strategy": "oversold_reversal",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "0688829af24b",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
     },
     {
       "market": "cn",
       "strategy": "quality_value",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "bf2e178d3151",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
     },
     {
       "market": "cn",
       "strategy": "shrink_pullback",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "d920af731709",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.2
     },
     {
       "market": "cn",
       "strategy": "volume_breakout",
       "track": "rules",
-      "status": "failed",
-      "error": "stale CN snapshot quote_date 2026-12-10 < 2026-12-11",
-      "seconds": 0.0
+      "status": "ok",
+      "run_id": "05b66497f9ec",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
     },
     {
       "market": "hk",
       "strategy": "global_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "13173e2e31a6",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-11",
       "seconds": 0.0
     },
     {
       "market": "jp",
       "strategy": "global_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "ad13ebd9ae20",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-11",
       "seconds": 0.0
     },
     {
       "market": "kr",
       "strategy": "global_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "a7cb0dc313a6",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-11",
       "seconds": 0.0
     },
     {
       "market": "tw",
       "strategy": "global_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "5b8b374943de",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-11",
+      "seconds": 0.0
     },
     {
       "market": "in",
       "strategy": "global_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "9d1f23c0793c",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-11",
       "seconds": 0.0
     }
   ],
   "effective_dates": {
+    "cn": "2026-12-11",
     "hk": "2026-12-11",
     "jp": "2026-12-11",
     "kr": "2026-12-11",
     "tw": "2026-12-11",
     "in": "2026-12-11"
-  }
+  },
+  "ai_entries": [
+    {
+      "market": "cn",
+      "strategy": "balanced_alpha",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: 600256 fund_flow: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。 | 300769 announcement: Response ended prematurely | fund_flow: provider cooldown active (skipped 9 candidates)",
+      "seconds": 35.8
+    },
+    {
+      "market": "cn",
+      "strategy": "blue_chip_income",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 12 candidates)",
+      "seconds": 7.6
+    },
+    {
+      "market": "cn",
+      "strategy": "capital_heat",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 12 candidates)",
+      "seconds": 10.1
+    },
+    {
+      "market": "cn",
+      "strategy": "dual_low",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 12 candidates)",
+      "seconds": 8.5
+    },
+    {
+      "market": "cn",
+      "strategy": "low_volatility_quality",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 11 candidates)",
+      "seconds": 6.6
+    },
+    {
+      "market": "cn",
+      "strategy": "momentum_quality",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 11 candidates)",
+      "seconds": 8.7
+    },
+    {
+      "market": "cn",
+      "strategy": "oversold_reversal",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 11 candidates)",
+      "seconds": 6.1
+    },
+    {
+      "market": "cn",
+      "strategy": "quality_value",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 7 candidates)",
+      "seconds": 11.6
+    },
+    {
+      "market": "cn",
+      "strategy": "shrink_pullback",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 7 candidates)",
+      "seconds": 11.2
+    },
+    {
+      "market": "cn",
+      "strategy": "volume_breakout",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 9 candidates)",
+      "seconds": 10.1
+    }
+  ]
 }
